@@ -1,0 +1,10 @@
+# Windows & macOS system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary Office / PDF lock files
+~$*.pdf
+~$*.pptx
+~$*.docx
+*.tmp
